@@ -1,4 +1,4 @@
-# Cross-Device Services unlock
+﻿# Cross-Device Services unlock
 
 A KernelSU / Magisk module that turns on Google's **Cross-device services** (notification
 sync, App Cast, Quick Access, task handoff) on Android devices Google doesn't enable them for,
@@ -13,8 +13,8 @@ that allow tablets and Samsung DeX, use those allowlists instead of build charac
 and show the feature toggles:
 
 - `com.google.android.gms.multidevice`: `MultideviceSettingsConfig__is_tablet_allowed_for_multidevice_sync`,
-  `…is_samsung_desktop_allowed_for_multidevice_sync`, the `…should_display_*_toggle` flags,
-  `…use_build_characteristics_to_gate_allowed_form_factors=false`, and related numeric flags
+  `â€¦is_samsung_desktop_allowed_for_multidevice_sync`, the `â€¦should_display_*_toggle` flags,
+  `â€¦use_build_characteristics_to_gate_allowed_form_factors=false`, and related numeric flags
 - `com.google.android.gms.dtdi`: three numeric flags
 - `com.google.android.gms.auth.proximity`: `ProximityAuth__is_better_together_host_supported`,
   `ProximityAuth__is_sms_sync_feature_allowed`
@@ -71,3 +71,8 @@ CLASSPATH=flagtool.dex app_process /system/bin dev.deang.flagtool.Main FILE ARG.
 ## License
 
 [MIT](LICENSE).
+
+## Contributors
+
+- **IlDea** ([@Nessuno6](https://github.com/Nessuno6))
+- **Antigravity** (AI coding assistant)
